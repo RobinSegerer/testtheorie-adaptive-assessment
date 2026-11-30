@@ -1,0 +1,852 @@
+[
+  {
+    "item_id": "HS26_V01_01",
+    "lecture": 1,
+    "source_page": 34,
+    "dimension": "VL 1",
+    "b_value": -2,
+    "b_basis": "expert_estimate",
+    "stem": "Welche Skala besitzt eine Rangordnung, aber keine zwingend gleichen Abstände?",
+    "options": {
+      "A": "Ordinalskala",
+      "B": "Nominalskala",
+      "C": "Intervallskala",
+      "D": "Verhältnisskala"
+    },
+    "correct_key": "A",
+    "rationale": "Ordinale Werte erlauben Rangvergleiche, nicht die Interpretation gleicher Differenzen."
+  },
+  {
+    "item_id": "HS26_V01_02",
+    "lecture": 1,
+    "source_page": 37,
+    "dimension": "VL 1",
+    "b_value": -1,
+    "b_basis": "expert_estimate",
+    "stem": "Welcher Vergleich ist bei einer Intervallskala ohne natürlichen Nullpunkt nicht sinnvoll?",
+    "options": {
+      "A": "Ein Wert ist doppelt so gross wie ein anderer.",
+      "B": "Eine Differenz von 10 Einheiten",
+      "C": "Die Rangordnung zweier Werte",
+      "D": "Die Gleichheit zweier Differenzen"
+    },
+    "correct_key": "A",
+    "rationale": "Quotienten von Werten benötigen einen inhaltlich definierten Nullpunkt."
+  },
+  {
+    "item_id": "HS26_V01_03",
+    "lecture": 1,
+    "source_page": 45,
+    "dimension": "VL 1",
+    "b_value": 0,
+    "b_basis": "expert_estimate",
+    "stem": "Die Kovarianz zweier Variablen beträgt 6, ihre Standardabweichungen 2 und 4. Wie gross ist r?",
+    "options": {
+      "A": "0.75",
+      "B": "0.50",
+      "C": "1.33",
+      "D": "0.375"
+    },
+    "correct_key": "A",
+    "rationale": "r = cov(X,Y)/(SD(X)·SD(Y)) = 6/8."
+  },
+  {
+    "item_id": "HS26_V01_04",
+    "lecture": 1,
+    "source_page": 32,
+    "dimension": "VL 1",
+    "b_value": 1,
+    "b_basis": "expert_estimate",
+    "stem": "Was muss eine strukturtreue Messung mindestens gewährleisten?",
+    "options": {
+      "A": "Die relevanten empirischen Relationen werden numerisch repräsentiert.",
+      "B": "Alle Messwerte sind normalverteilt.",
+      "C": "Die Zahlen sind stets ganze Zahlen.",
+      "D": "Das Merkmal ist direkt beobachtbar."
+    },
+    "correct_key": "A",
+    "rationale": "Messung bildet relevante Relationen des empirischen Relativs auf ein numerisches Relativ ab."
+  },
+  {
+    "item_id": "HS26_V01_05",
+    "lecture": 1,
+    "source_page": 46,
+    "dimension": "VL 1",
+    "b_value": 2,
+    "b_basis": "expert_estimate",
+    "stem": "X wird durch 3X+5 ersetzt, Y bleibt unverändert. Was geschieht mit r(X,Y)?",
+    "options": {
+      "A": "Es bleibt unverändert.",
+      "B": "Es verdreifacht sich.",
+      "C": "Es erhöht sich um 5.",
+      "D": "Es halbiert sich."
+    },
+    "correct_key": "A",
+    "rationale": "Eine positive lineare Transformation verändert die Pearson-Korrelation nicht."
+  },
+  {
+    "item_id": "HS26_V02_01",
+    "lecture": 2,
+    "source_page": 9,
+    "dimension": "VL 2",
+    "b_value": -2,
+    "b_basis": "expert_estimate",
+    "stem": "Was ist vor der Itemformulierung zu klären?",
+    "options": {
+      "A": "Das intendierte Konstrukt und der Geltungsbereich",
+      "B": "Die endgültige Normtabelle",
+      "C": "Die empirische Trennschärfe",
+      "D": "Die Retest-Korrelation"
+    },
+    "correct_key": "A",
+    "rationale": "Testkonstruktion beginnt mit der Definition des zu erfassenden Merkmals."
+  },
+  {
+    "item_id": "HS26_V02_02",
+    "lecture": 2,
+    "source_page": 14,
+    "dimension": "VL 2",
+    "b_value": -1,
+    "b_basis": "expert_estimate",
+    "stem": "Welches Beispiel beschreibt ein reflektives Messmodell?",
+    "options": {
+      "A": "Eine latente Ängstlichkeit beeinflusst Antworten auf mehrere Angstitems.",
+      "B": "Ein Index wird aus Einkommen und Ausbildung gebildet.",
+      "C": "Die Summe der Ausgaben definiert das Budget.",
+      "D": "Ein Risikoscore wird aus unabhängigen Risikofaktoren gebildet."
+    },
+    "correct_key": "A",
+    "rationale": "Reflektive Indikatoren werden als Auswirkungen des latenten Merkmals modelliert."
+  },
+  {
+    "item_id": "HS26_V02_03",
+    "lecture": 2,
+    "source_page": 20,
+    "dimension": "VL 2",
+    "b_value": 0,
+    "b_basis": "expert_estimate",
+    "stem": "Was kennzeichnet einen reinen Powertest im Gegensatz zum Speedtest?",
+    "options": {
+      "A": "Die Schwierigkeit, nicht primär der Zeitdruck, begrenzt die Leistung.",
+      "B": "Alle Items sind gleich leicht.",
+      "C": "Die Bearbeitungszeit bestimmt allein den Score.",
+      "D": "Die Testpersonen beurteilen sich selbst."
+    },
+    "correct_key": "A",
+    "rationale": "Beim Powertest steht die Bewältigung unterschiedlich schwieriger Aufgaben im Vordergrund."
+  },
+  {
+    "item_id": "HS26_V02_04",
+    "lecture": 2,
+    "source_page": 50,
+    "dimension": "VL 2",
+    "b_value": 1,
+    "b_basis": "expert_estimate",
+    "stem": "Eine Antwortkategorie lautet '20–30 Jahre', die nächste '30–40 Jahre'. Welches Problem entsteht?",
+    "options": {
+      "A": "Die Kategorien sind nicht disjunkt.",
+      "B": "Die Kategorien sind zu reliabel.",
+      "C": "Die Kategorien sind nicht ordinal.",
+      "D": "Die Kategorien haben keine Bezeichnungen."
+    },
+    "correct_key": "A",
+    "rationale": "30-jährige Personen passen in beide Kategorien."
+  },
+  {
+    "item_id": "HS26_V02_05",
+    "lecture": 2,
+    "source_page": 5,
+    "dimension": "VL 2",
+    "b_value": 2,
+    "b_basis": "expert_estimate",
+    "stem": "Ein Item wird statt 0–3 versehentlich 1–4 codiert. Was passiert mit der Varianz des Summenwerts?",
+    "options": {
+      "A": "Sie bleibt unverändert.",
+      "B": "Sie steigt um 1.",
+      "C": "Sie sinkt um 1.",
+      "D": "Sie vervierfacht sich."
+    },
+    "correct_key": "A",
+    "rationale": "Die Addition einer Konstanten verschiebt alle Summenwerte gleich; ihre Varianz bleibt gleich."
+  },
+  {
+    "item_id": "HS26_V03_01",
+    "lecture": 3,
+    "source_page": 17,
+    "dimension": "VL 3",
+    "b_value": -2,
+    "b_basis": "expert_estimate",
+    "stem": "Wie lautet das Grundmodell der Klassischen Testtheorie?",
+    "options": {
+      "A": "Beobachteter Wert = wahrer Wert + Fehlerwert",
+      "B": "Wahrer Wert = beobachteter Wert + Fehlerwert",
+      "C": "Beobachteter Wert = wahrer Wert × Fehlerwert",
+      "D": "Fehlerwert = wahrer Wert × beobachteter Wert"
+    },
+    "correct_key": "A",
+    "rationale": "Das additive KTT-Modell zerlegt den beobachteten Wert."
+  },
+  {
+    "item_id": "HS26_V03_02",
+    "lecture": 3,
+    "source_page": 22,
+    "dimension": "VL 3",
+    "b_value": -1,
+    "b_basis": "expert_estimate",
+    "stem": "80 von 100 Personen lösen ein dichotomes Item richtig. Wie gross ist der unbereinigte Lösungsanteil?",
+    "options": {
+      "A": "0.80",
+      "B": "0.20",
+      "C": "0.64",
+      "D": "0.16"
+    },
+    "correct_key": "A",
+    "rationale": "Der Lösungsanteil ist die Zahl richtiger Antworten geteilt durch die Zahl gültiger Antworten."
+  },
+  {
+    "item_id": "HS26_V03_03",
+    "lecture": 3,
+    "source_page": 39,
+    "dimension": "VL 3",
+    "b_value": 0,
+    "b_basis": "expert_estimate",
+    "stem": "Bei welchem Lösungsanteil ist die Varianz eines dichotomen Items maximal?",
+    "options": {
+      "A": "0.50",
+      "B": "0.10",
+      "C": "0.80",
+      "D": "1.00"
+    },
+    "correct_key": "A",
+    "rationale": "Var(X)=p(1−p) erreicht bei p=.5 ihr Maximum."
+  },
+  {
+    "item_id": "HS26_V03_04",
+    "lecture": 3,
+    "source_page": 45,
+    "dimension": "VL 3",
+    "b_value": 1,
+    "b_basis": "expert_estimate",
+    "stem": "Warum wird bei der Part-Whole-Korrektur das betreffende Item aus dem Gesamtscore entfernt?",
+    "options": {
+      "A": "Um die künstliche Erhöhung der Korrelation durch Selbstüberlappung zu vermeiden.",
+      "B": "Um die Itemvarianz zu maximieren.",
+      "C": "Um den Rateanteil zu eliminieren.",
+      "D": "Um die Anzahl fehlender Werte zu reduzieren."
+    },
+    "correct_key": "A",
+    "rationale": "Die korrigierte Trennschärfe korreliert das Item mit dem Restscore."
+  },
+  {
+    "item_id": "HS26_V03_05",
+    "lecture": 3,
+    "source_page": 29,
+    "dimension": "VL 3",
+    "b_value": 2,
+    "b_basis": "expert_estimate",
+    "stem": "Vier Antwortoptionen, eine richtig; 55 % lösen das Item. Welcher ratebereinigte Anteil ergibt sich nach (p−1/k)/(1−1/k)?",
+    "options": {
+      "A": "0.40",
+      "B": "0.30",
+      "C": "0.55",
+      "D": "0.73"
+    },
+    "correct_key": "A",
+    "rationale": "(.55−.25)/.75=.40; das Verfahren setzt das zugrunde gelegte Ratemodell voraus."
+  },
+  {
+    "item_id": "HS26_V04_01",
+    "lecture": 4,
+    "source_page": 12,
+    "dimension": "VL 4",
+    "b_value": -2,
+    "b_basis": "expert_estimate",
+    "stem": "Was beschreibt die Reliabilität im KTT-Modell?",
+    "options": {
+      "A": "Den Anteil wahrer Varianz an der beobachteten Varianz",
+      "B": "Den Anteil der gelösten Items",
+      "C": "Die Übereinstimmung mit einem externen Kriterium",
+      "D": "Die durchschnittliche Itemschwierigkeit"
+    },
+    "correct_key": "A",
+    "rationale": "Rel(Y)=Var(t)/Var(Y)."
+  },
+  {
+    "item_id": "HS26_V04_02",
+    "lecture": 4,
+    "source_page": 22,
+    "dimension": "VL 4",
+    "b_value": -1,
+    "b_basis": "expert_estimate",
+    "stem": "Warum kann eine geringe Retest-Korrelation bei einem veränderlichen Merkmal problematisch zu interpretieren sein?",
+    "options": {
+      "A": "Echte Merkmalsänderungen können die Korrelation beeinflussen.",
+      "B": "Retest erfordert zwingend zwei unterschiedliche Testformen.",
+      "C": "Retest-Korrelationen sind immer negativ.",
+      "D": "Ein Zeitintervall erhöht immer die Reliabilität."
+    },
+    "correct_key": "A",
+    "rationale": "Retest-Reliabilität setzt voraus, dass die relevanten wahren Unterschiede hinreichend stabil sind."
+  },
+  {
+    "item_id": "HS26_V04_03",
+    "lecture": 4,
+    "source_page": 29,
+    "dimension": "VL 4",
+    "b_value": 0,
+    "b_basis": "expert_estimate",
+    "stem": "Ein Test mit Reliabilität .60 wird durch vergleichbare Items auf die doppelte Länge erweitert. Welche Reliabilität prognostiziert Spearman-Brown?",
+    "options": {
+      "A": "0.75",
+      "B": "0.80",
+      "C": "0.90",
+      "D": "1.20"
+    },
+    "correct_key": "A",
+    "rationale": "2·.60/(1+.60)=.75 unter den Annahmen der Längenformel."
+  },
+  {
+    "item_id": "HS26_V04_04",
+    "lecture": 4,
+    "source_page": 40,
+    "dimension": "VL 4",
+    "b_value": 1,
+    "b_basis": "expert_estimate",
+    "stem": "Ein Test hat SD=10 und Rel=.84. Wie gross ist der Standardmessfehler?",
+    "options": {
+      "A": "4",
+      "B": "1.6",
+      "C": "8.4",
+      "D": "16"
+    },
+    "correct_key": "A",
+    "rationale": "SD(e)=SD(Y)·√(1−Rel)=10·.4."
+  },
+  {
+    "item_id": "HS26_V04_05",
+    "lecture": 4,
+    "source_page": 16,
+    "dimension": "VL 4",
+    "b_value": 2,
+    "b_basis": "expert_estimate",
+    "stem": "Zwei parallele Tests haben jeweils Varianz 25 und Kovarianz 20. Wie gross ist ihre Reliabilität?",
+    "options": {
+      "A": "0.80",
+      "B": "0.64",
+      "C": "0.50",
+      "D": "0.20"
+    },
+    "correct_key": "A",
+    "rationale": "Unter Parallelität entspricht die Kovarianz der wahren Varianz; 20/25=.80."
+  },
+  {
+    "item_id": "HS26_V05_01",
+    "lecture": 5,
+    "source_page": 17,
+    "dimension": "VL 5",
+    "b_value": -2,
+    "b_basis": "expert_estimate",
+    "stem": "Worauf bezieht sich Validität im modernen Verständnis primär?",
+    "options": {
+      "A": "Auf die beabsichtigte Interpretation und Nutzung von Testwerten",
+      "B": "Auf die Stabilität jedes einzelnen Items",
+      "C": "Auf eine unveränderliche Eigenschaft des Testhefts",
+      "D": "Auf die Länge des Tests"
+    },
+    "correct_key": "A",
+    "rationale": "Validitätsevidenz stützt konkrete Testwertinterpretationen und Verwendungen."
+  },
+  {
+    "item_id": "HS26_V05_02",
+    "lecture": 5,
+    "source_page": 23,
+    "dimension": "VL 5",
+    "b_value": -1,
+    "b_basis": "expert_estimate",
+    "stem": "Ein Mathematiktest erfasst nur Addition, soll aber die gesamte Mathematikkompetenz abbilden. Welches Problem liegt vor?",
+    "options": {
+      "A": "Konstruktunterrepräsentation",
+      "B": "Kriteriumskontamination",
+      "C": "Retest-Effekt",
+      "D": "Part-Whole-Überlappung"
+    },
+    "correct_key": "A",
+    "rationale": "Wesentliche Bereiche des Zielkonstrukts fehlen."
+  },
+  {
+    "item_id": "HS26_V05_03",
+    "lecture": 5,
+    "source_page": 31,
+    "dimension": "VL 5",
+    "b_value": 0,
+    "b_basis": "expert_estimate",
+    "stem": "Wann liegt inkrementelle Validität vor?",
+    "options": {
+      "A": "Ein neuer Test verbessert die Kriteriumsvorhersage über vorhandene Prädiktoren hinaus.",
+      "B": "Ein Test hat mehr Items als der alte.",
+      "C": "Ein Test korreliert perfekt mit sich selbst.",
+      "D": "Ein Test ist leichter durchzuführen."
+    },
+    "correct_key": "A",
+    "rationale": "Entscheidend ist zusätzliche prognostische Information."
+  },
+  {
+    "item_id": "HS26_V05_04",
+    "lecture": 5,
+    "source_page": 37,
+    "dimension": "VL 5",
+    "b_value": 1,
+    "b_basis": "expert_estimate",
+    "stem": "Wozu dient das nomologische Netz?",
+    "options": {
+      "A": "Zur Prüfung theoretisch erwarteter Beziehungen eines Konstrukts",
+      "B": "Zur zufälligen Auswahl von Items",
+      "C": "Zur Standardisierung der Instruktion",
+      "D": "Zur Schätzung der Itemlösungszeit"
+    },
+    "correct_key": "A",
+    "rationale": "Ein nomologisches Netz verknüpft Konstrukte und beobachtbare Indikatoren durch theoretische Beziehungen."
+  },
+  {
+    "item_id": "HS26_V05_05",
+    "lecture": 5,
+    "source_page": 47,
+    "dimension": "VL 5",
+    "b_value": 2,
+    "b_basis": "expert_estimate",
+    "stem": "r(X,Y)=.48, Rel(X)=.64, Rel(Y)=.81. Wie gross ist die doppelt minderungskorrigierte Korrelation?",
+    "options": {
+      "A": "0.667",
+      "B": "0.533",
+      "C": "0.48",
+      "D": "0.926"
+    },
+    "correct_key": "A",
+    "rationale": "Unter den Annahmen der Minderungskorrektur: .48/√(.64·.81)=.667."
+  },
+  {
+    "item_id": "HS26_V06_01",
+    "lecture": 6,
+    "source_page": 8,
+    "dimension": "VL 6",
+    "b_value": -2,
+    "b_basis": "expert_estimate",
+    "stem": "Was ist das zentrale Ziel einer EFA?",
+    "options": {
+      "A": "Zusammenhänge beobachteter Variablen durch latente Faktoren zu erklären.",
+      "B": "Eine vorab festgelegte Struktur zwingend zu bestätigen.",
+      "C": "Die Lösungswahrscheinlichkeit eines dichotomen Items zu berechnen.",
+      "D": "Die Testdauer zu minimieren."
+    },
+    "correct_key": "A",
+    "rationale": "EFA ist ein strukturfindendes Verfahren."
+  },
+  {
+    "item_id": "HS26_V06_02",
+    "lecture": 6,
+    "source_page": 13,
+    "dimension": "VL 6",
+    "b_value": -1,
+    "b_basis": "expert_estimate",
+    "stem": "Was prüft der Bartlett-Test auf Sphärizität bei der EFA?",
+    "options": {
+      "A": "Ob die Populationskorrelationsmatrix einer Einheitsmatrix entspricht.",
+      "B": "Ob alle Eigenwerte grösser als eins sind.",
+      "C": "Ob alle Ladungen gleich gross sind.",
+      "D": "Ob die Faktoren unkorreliert sind."
+    },
+    "correct_key": "A",
+    "rationale": "Die Nullhypothese ist eine Einheitskorrelationsmatrix."
+  },
+  {
+    "item_id": "HS26_V06_03",
+    "lecture": 6,
+    "source_page": 24,
+    "dimension": "VL 6",
+    "b_value": 0,
+    "b_basis": "expert_estimate",
+    "stem": "Welches Verfahren ist eine Faktorenextraktionsmethode, die gemeinsame Varianz modelliert?",
+    "options": {
+      "A": "Hauptachsenanalyse",
+      "B": "Hauptkomponentenanalyse",
+      "C": "Varimax",
+      "D": "Parallelanalyse"
+    },
+    "correct_key": "A",
+    "rationale": "Die Hauptachsenanalyse modelliert gemeinsame Varianz; Varimax ist Rotation, PA ein Retentionskriterium."
+  },
+  {
+    "item_id": "HS26_V06_04",
+    "lecture": 6,
+    "source_page": 36,
+    "dimension": "VL 6",
+    "b_value": 1,
+    "b_basis": "expert_estimate",
+    "stem": "Beobachtete Eigenwerte: 3.2, 1.5, 1.1, .6; Vergleichswerte der Parallelanalyse: 1.4, 1.2, 1.15, 1.0. Wie viele Faktoren legt der Vergleich nahe?",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "1"
+    },
+    "correct_key": "A",
+    "rationale": "Nur die ersten beiden beobachteten Eigenwerte übersteigen ihre Vergleichswerte."
+  },
+  {
+    "item_id": "HS26_V06_05",
+    "lecture": 6,
+    "source_page": 42,
+    "dimension": "VL 6",
+    "b_value": 2,
+    "b_basis": "expert_estimate",
+    "stem": "Warum kann eine oblique Rotation gegenüber einer orthogonalen Rotation sinnvoll sein?",
+    "options": {
+      "A": "Sie erlaubt Korrelationen zwischen den Faktoren.",
+      "B": "Sie erzwingt gleiche Faktorladungen.",
+      "C": "Sie entfernt die Einzigartigkeit der Items.",
+      "D": "Sie garantiert eine Ein-Faktor-Lösung."
+    },
+    "correct_key": "A",
+    "rationale": "Oblique Rotation erlaubt korrelierte Faktoren."
+  },
+  {
+    "item_id": "HS26_V07_01",
+    "lecture": 7,
+    "source_page": 7,
+    "dimension": "VL 7",
+    "b_value": -2,
+    "b_basis": "expert_estimate",
+    "stem": "Was wird in einer CFA typischerweise vor der Analyse festgelegt?",
+    "options": {
+      "A": "Welche Indikatoren welchen Faktoren zugeordnet sind",
+      "B": "Die empirisch beobachteten Korrelationen",
+      "C": "Die exakt erreichten Fit-Indizes",
+      "D": "Die endgültigen geschätzten Faktorladungen"
+    },
+    "correct_key": "A",
+    "rationale": "Die Modellstruktur wird theoretisch spezifiziert."
+  },
+  {
+    "item_id": "HS26_V07_02",
+    "lecture": 7,
+    "source_page": 7,
+    "dimension": "VL 7",
+    "b_value": -1,
+    "b_basis": "expert_estimate",
+    "stem": "Im Modell y_iv=α_i+λ_iη_v+ε_iv: Was bezeichnet λ_i?",
+    "options": {
+      "A": "Die Faktorladung des Items",
+      "B": "Den Iteminterzept",
+      "C": "Den Faktorwert einer Person",
+      "D": "Die Residualvarianz"
+    },
+    "correct_key": "A",
+    "rationale": "Die Ladung beschreibt den Zusammenhang zwischen Faktor und Indikator."
+  },
+  {
+    "item_id": "HS26_V07_03",
+    "lecture": 7,
+    "source_page": 15,
+    "dimension": "VL 7",
+    "b_value": 0,
+    "b_basis": "expert_estimate",
+    "stem": "Zwei standardisierte Indikatoren laden .7 und .6 auf denselben standardisierten Faktor; ihre Residuen korrelieren nicht. Welche Korrelation impliziert das Modell?",
+    "options": {
+      "A": "0.42",
+      "B": "0.65",
+      "C": "0.13",
+      "D": "0.49"
+    },
+    "correct_key": "A",
+    "rationale": "Bei Var(η)=1 und unkorrelierten Residuen ist r=.7·.6=.42."
+  },
+  {
+    "item_id": "HS26_V07_04",
+    "lecture": 7,
+    "source_page": 49,
+    "dimension": "VL 7",
+    "b_value": 1,
+    "b_basis": "expert_estimate",
+    "stem": "Wann ist ein gewöhnlicher χ²-Differenztest zum Modellvergleich grundsätzlich geeignet?",
+    "options": {
+      "A": "Bei geschachtelten Modellen unter den passenden Schätzannahmen",
+      "B": "Bei beliebigen nicht geschachtelten Modellen",
+      "C": "Nur bei identischen Freiheitsgraden",
+      "D": "Immer, sobald beide Modelle CFI>.95 haben"
+    },
+    "correct_key": "A",
+    "rationale": "Das restriktivere Modell muss ein Spezialfall des weniger restriktiven Modells sein."
+  },
+  {
+    "item_id": "HS26_V07_05",
+    "lecture": 7,
+    "source_page": 50,
+    "dimension": "VL 7",
+    "b_value": 2,
+    "b_basis": "expert_estimate",
+    "stem": "Welche zusätzliche Gleichheitsrestriktion unterscheidet skalare von metrischer Messinvarianz bei metrischen Indikatoren?",
+    "options": {
+      "A": "Gleiche Interzepte",
+      "B": "Gleiche Residualvarianzen",
+      "C": "Gleiche latente Mittelwerte",
+      "D": "Gleiche Faktorvarianzen"
+    },
+    "correct_key": "A",
+    "rationale": "Skalare Invarianz ergänzt gleiche Ladungen um gleiche Interzepte."
+  },
+  {
+    "item_id": "HS26_V08_01",
+    "lecture": 8,
+    "source_page": 12,
+    "dimension": "VL 8",
+    "b_value": -2,
+    "b_basis": "expert_estimate",
+    "stem": "Was bedeutet MTMM?",
+    "options": {
+      "A": "Multitrait-Multimethod",
+      "B": "Multiple Test Measurement Model",
+      "C": "Mean Trait Measurement Method",
+      "D": "Multilevel Test Model Matrix"
+    },
+    "correct_key": "A",
+    "rationale": "MTMM kombiniert mehrere Traits und Methoden."
+  },
+  {
+    "item_id": "HS26_V08_02",
+    "lecture": 8,
+    "source_page": 23,
+    "dimension": "VL 8",
+    "b_value": -1,
+    "b_basis": "expert_estimate",
+    "stem": "Welche Korrelation liefert in der MTMM-Matrix Hinweise auf konvergente Validität?",
+    "options": {
+      "A": "Monotrait-Heteromethod",
+      "B": "Heterotrait-Monomethod",
+      "C": "Heterotrait-Heteromethod",
+      "D": "Reliabilitätsdiagonale"
+    },
+    "correct_key": "A",
+    "rationale": "Dasselbe Merkmal wird mit unterschiedlichen Methoden erfasst."
+  },
+  {
+    "item_id": "HS26_V08_03",
+    "lecture": 8,
+    "source_page": 25,
+    "dimension": "VL 8",
+    "b_value": 0,
+    "b_basis": "expert_estimate",
+    "stem": "Warum können Heterotrait-Monomethod-Korrelationen hoch sein?",
+    "options": {
+      "A": "Ein gemeinsamer Methodeneffekt kann verschiedene Traits beeinflussen.",
+      "B": "Sie messen zwingend denselben Trait.",
+      "C": "Sie sind per Definition Reliabilitäten.",
+      "D": "Sie müssen wegen lokaler Unabhängigkeit null sein."
+    },
+    "correct_key": "A",
+    "rationale": "Gemeinsame Methodenvarianz kann die beobachteten Korrelationen erhöhen."
+  },
+  {
+    "item_id": "HS26_V08_04",
+    "lecture": 8,
+    "source_page": 29,
+    "dimension": "VL 8",
+    "b_value": 1,
+    "b_basis": "expert_estimate",
+    "stem": "Eine MTMM-Matrix zeigt hohe Monotrait-Heteromethod-, aber ähnlich hohe Heterotrait-Heteromethod-Korrelationen. Was ist kritisch?",
+    "options": {
+      "A": "Die diskriminante Validität ist fraglich.",
+      "B": "Konvergente Validität ist zwingend null.",
+      "C": "Alle Items haben Varianz null.",
+      "D": "Die Messmethoden sind zwingend identisch."
+    },
+    "correct_key": "A",
+    "rationale": "Unterschiedliche Traits sollten hinreichend voneinander unterscheidbar sein."
+  },
+  {
+    "item_id": "HS26_V08_05",
+    "lecture": 8,
+    "source_page": 33,
+    "dimension": "VL 8",
+    "b_value": 2,
+    "b_basis": "expert_estimate",
+    "stem": "Ein standardisiertes Item lädt .6 auf seinen Trait und .5 auf einen unkorrelierten Methodenfaktor. Wie gross ist bei unkorreliertem Residuum die Residualvarianz?",
+    "options": {
+      "A": "0.39",
+      "B": "0.61",
+      "C": "0.11",
+      "D": "0.50"
+    },
+    "correct_key": "A",
+    "rationale": "1−.6²−.5²=.39 unter den genannten Annahmen."
+  },
+  {
+    "item_id": "HS26_V09_01",
+    "lecture": 9,
+    "source_page": 21,
+    "dimension": "VL 9",
+    "b_value": -2,
+    "b_basis": "expert_estimate",
+    "stem": "Was modelliert das dichotome Raschmodell?",
+    "options": {
+      "A": "Die Lösungswahrscheinlichkeit in Abhängigkeit von η und β",
+      "B": "Die Anzahl Antwortalternativen eines Items",
+      "C": "Die Korrelation zweier paralleler Tests",
+      "D": "Die Dauer einer Testung"
+    },
+    "correct_key": "A",
+    "rationale": "Das Raschmodell ist ein probabilistisches Modell dichotomer Antworten."
+  },
+  {
+    "item_id": "HS26_V09_02",
+    "lecture": 9,
+    "source_page": 23,
+    "dimension": "VL 9",
+    "b_value": -1,
+    "b_basis": "expert_estimate",
+    "stem": "Wie gross ist die Lösungswahrscheinlichkeit im Raschmodell, wenn η=β?",
+    "options": {
+      "A": "0.50",
+      "B": "0.00",
+      "C": "1.00",
+      "D": "0.25"
+    },
+    "correct_key": "A",
+    "rationale": "Die logistische Funktion ist bei η−β=0 gleich .5."
+  },
+  {
+    "item_id": "HS26_V09_03",
+    "lecture": 9,
+    "source_page": 21,
+    "dimension": "VL 9",
+    "b_value": 0,
+    "b_basis": "expert_estimate",
+    "stem": "Bei η=1 und β=−1: Wie gross ist P(X=1) näherungsweise?",
+    "options": {
+      "A": "0.88",
+      "B": "0.73",
+      "C": "0.50",
+      "D": "0.12"
+    },
+    "correct_key": "A",
+    "rationale": "logistic(2)=1/(1+exp(−2))≈.881."
+  },
+  {
+    "item_id": "HS26_V09_04",
+    "lecture": 9,
+    "source_page": 30,
+    "dimension": "VL 9",
+    "b_value": 1,
+    "b_basis": "expert_estimate",
+    "stem": "Was verlangt lokale stochastische Unabhängigkeit?",
+    "options": {
+      "A": "Bedingt auf η sind die Itemantworten unabhängig.",
+      "B": "Unbedingt müssen alle Itemkorrelationen null sein.",
+      "C": "Alle Items besitzen die gleiche Schwierigkeit.",
+      "D": "Die Personenparameter müssen normalverteilt sein."
+    },
+    "correct_key": "A",
+    "rationale": "Unbedingte Zusammenhänge dürfen über das gemeinsame latente Merkmal entstehen."
+  },
+  {
+    "item_id": "HS26_V09_05",
+    "lecture": 9,
+    "source_page": 42,
+    "dimension": "VL 9",
+    "b_value": 2,
+    "b_basis": "expert_estimate",
+    "stem": "Warum ist der Summenwert im dichotomen Raschmodell besonders wichtig?",
+    "options": {
+      "A": "Bei vorgegebenen Itemparametern ist er eine suffiziente Statistik für η.",
+      "B": "Er beseitigt jede Messunsicherheit.",
+      "C": "Er ist bei unterschiedlichen Itemsets ohne Weiteres vergleichbar.",
+      "D": "Er ist auch im 2PL-Modell immer suffizient."
+    },
+    "correct_key": "A",
+    "rationale": "Die Antwortmuster gleicher Rohsumme liefern bei demselben Itemset dieselbe Likelihood-Information für η."
+  },
+  {
+    "item_id": "HS26_V10_01",
+    "lecture": 10,
+    "source_page": 8,
+    "dimension": "VL 10",
+    "b_value": -2,
+    "b_basis": "expert_estimate",
+    "stem": "Was bedeutet ein negativer β-Wert bei einer auf null zentrierten Rasch-Skala?",
+    "options": {
+      "A": "Das Item liegt auf der leichteren Seite der Skala.",
+      "B": "Das Item diskriminiert negativ.",
+      "C": "Die Lösungswahrscheinlichkeit ist negativ.",
+      "D": "Das Item verletzt zwingend das Modell."
+    },
+    "correct_key": "A",
+    "rationale": "Kleinere β-Werte bedeuten bei gleicher Fähigkeit höhere Lösungswahrscheinlichkeiten."
+  },
+  {
+    "item_id": "HS26_V10_02",
+    "lecture": 10,
+    "source_page": 8,
+    "dimension": "VL 10",
+    "b_value": -1,
+    "b_basis": "expert_estimate",
+    "stem": "Welchem Zweck dient die Festlegung Σβ_i=0?",
+    "options": {
+      "A": "Der Identifikation des Skalenursprungs",
+      "B": "Der Erzwingung gleicher Itemschwierigkeiten",
+      "C": "Der Maximierung der Trennschärfe",
+      "D": "Der Beseitigung lokaler Abhängigkeit"
+    },
+    "correct_key": "A",
+    "rationale": "Eine gemeinsame Verschiebung von η und β verändert die Wahrscheinlichkeit nicht."
+  },
+  {
+    "item_id": "HS26_V10_03",
+    "lecture": 10,
+    "source_page": 25,
+    "dimension": "VL 10",
+    "b_value": 0,
+    "b_basis": "expert_estimate",
+    "stem": "Welcher zusätzliche Itemparameter unterscheidet das 2PL-Modell vom Raschmodell?",
+    "options": {
+      "A": "Ein itemspezifischer Diskriminationsparameter",
+      "B": "Ein individueller Retest-Parameter",
+      "C": "Ein Standardmessfehler pro Antwort",
+      "D": "Ein Faktorinterzept"
+    },
+    "correct_key": "A",
+    "rationale": "Im 2PL dürfen Itemkurven unterschiedliche Steigungen besitzen."
+  },
+  {
+    "item_id": "HS26_V10_04",
+    "lecture": 10,
+    "source_page": 20,
+    "dimension": "VL 10",
+    "b_value": 1,
+    "b_basis": "expert_estimate",
+    "stem": "Was prüft der Andersen-Likelihood-Quotienten-Test im Raschmodell typischerweise?",
+    "options": {
+      "A": "Die Invarianz der Itemparameter zwischen gebildeten Teilstichproben global.",
+      "B": "Die Reliabilität eines einzelnen Items.",
+      "C": "Die Normalverteilung der Rohscores.",
+      "D": "Die Gleichheit aller Itemschwierigkeiten."
+    },
+    "correct_key": "A",
+    "rationale": "Er vergleicht bedingte Likelihoods gemeinsamer und gruppenspezifischer Parameterschätzungen."
+  },
+  {
+    "item_id": "HS26_V10_05",
+    "lecture": 10,
+    "source_page": 31,
+    "dimension": "VL 10",
+    "b_value": 2,
+    "b_basis": "expert_estimate",
+    "stem": "Welche Itemschwierigkeit maximiert bei gegebener η die Fisher-Information eines Rasch-Items?",
+    "options": {
+      "A": "β=η",
+      "B": "β=η+3",
+      "C": "β=η−3",
+      "D": "Die Information ist unabhängig von β."
+    },
+    "correct_key": "A",
+    "rationale": "I(η)=P(1−P) ist bei P=.5 maximal."
+  }
+]
