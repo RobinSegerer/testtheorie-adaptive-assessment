@@ -12,7 +12,7 @@ create table public.tt_cat_attempts (
   id uuid primary key, player_id uuid not null references public.tt_cat_players(id),
   version text not null, bank_hash text not null, round_id text not null,
   mode text not null check(mode in ('practice','ranked')),
-  started_at timestamptz not null default now(), finished_at timestamptz,
+  started_at timestamptz not null default now(), finished_at timestamptz, pending jsonb,
   theta double precision, se double precision, score integer,
   check(score is null or (finished_at is not null and mode='ranked'))
 );
