@@ -192,8 +192,10 @@ def run_attempt(attempt, items, bank_hash, player, history):
     aid = attempt["id"]
     rs = responses(aid)
     theta,se = estimates(rs)
-    st.metric("Fähigkeit η",f"{theta:.2f}")
-    st.caption(f"Posterior-SD = {se:.2f} · {len(rs)}/{N_ITEMS} Items · {version}")
+    if attempt["mode"]=="practice" or len(rs)==N_ITEMS:
+        st.metric("Fähigkeit η",f"{theta:.2f}")
+        st.caption(f"Posterior-SD = {se:.2f}")
+    st.caption(f"{len(rs)}/{N_ITEMS} Items · {version}")
     st.progress(len(rs)/N_ITEMS)
     if len(rs) == N_ITEMS:
         if not attempt["finished_at"]:
@@ -230,7 +232,7 @@ def run_attempt(attempt, items, bank_hash, player, history):
         st.rerun()
         return
     it=next(i for i in items if i["item_id"]==pending["item_id"])
-    st.caption(f"Vorlesung {it['lecture']} · {'Routing' if pending['rule']=='routing' else 'Adaptiv / Erprobung'}")
+    st.caption(f"Vorlesung {it['lecture']}" if attempt["mode"]=="ranked" else f"Vorlesung {it['lecture']} · {'Routing' if pending['rule']=='routing' else 'Adaptiv / Erprobung'}")
     st.write(it["stem"])
     choice=st.radio("Eine Antwort auswählen",pending["order"],format_func=lambda k:it["options"][k],
                     index=None,key=KEY+aid+str(pending["position"])+it["item_id"])
