@@ -765,7 +765,12 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    section = st.sidebar.radio("Anwendung", ["Adaptives Lernen HS26", "Bisheriger Kompetenztest"], key="app_section")
+    if section == "Adaptives Lernen HS26":
+        from src.course_cat import render
+        render()
+    else:
+        main()
 
 st.sidebar.markdown("---")
 st.sidebar.caption("© Dr. Robin Segerer")
